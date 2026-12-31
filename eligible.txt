@@ -1,0 +1,1 @@
+Eligible bulk action test fixture.

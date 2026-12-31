@@ -1,0 +1,1 @@
+{"name":"QA readiness","on":"pull_request","jobs":{"qa-readiness":{"runs-on":"ubuntu-latest","steps":[{"run":"if [ \"$GITHUB_HEAD_REF\" = \"qa-blocked\" ]; then exit 1; fi"}]}}}
